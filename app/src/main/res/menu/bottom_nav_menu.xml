@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_mylocation"
+        android:title="בית" />
+    <item
+        android:id="@+id/nav_teams"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="קבוצות" />
+    <item
+        android:id="@+id/nav_matches"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="משחקים" />
+    <item
+        android:id="@+id/nav_ai"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="AI" />
+</menu>
